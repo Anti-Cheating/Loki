@@ -198,10 +198,11 @@ ${resourceLines}
 
 ## Sub-processors
 
-Trueyy uses a small, vetted set of sub-processors, each receiving only the data it needs. Full register at https://www.trueyy.com/sub-processors (last updated 5 July 2026).
+Trueyy uses a small, vetted set of sub-processors, each receiving only the data it needs. Full register at https://www.trueyy.com/sub-processors (last updated 3 December 2026).
 
 - Deepgram (United States) — interview audio — speech-to-text transcription
 - OpenAI (United States) — transcripts, app & window metadata, screenshots — AI analysis of interview activity and screen context
+- Langfuse (European Union) — AI request & response traces (transcripts, app & window metadata; emails and phone numbers masked) — AI quality monitoring and debugging
 - Cloudflare R2 (Asia) — screenshots, audio, avatars — encrypted object storage
 - Razorpay (India) — billing contact, payment metadata — payment processing
 - Resend (United States) — name, email — transactional email
