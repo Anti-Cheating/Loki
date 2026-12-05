@@ -6,7 +6,7 @@ import { BreadcrumbJsonLd } from '@/components/seo/BreadcrumbJsonLd';
 import { PageScrollReveal } from '@/components/layout/PageScrollReveal';
 import { BookDemoButton } from '@/components/ui/BookDemoButton';
 
-const LAST_UPDATED = '3 December 2026';
+const LAST_UPDATED = '5 December 2026';
 
 export const metadata: Metadata = {
   title: 'Sub-processors | Trueyy',
@@ -26,6 +26,7 @@ type Row = { name: string; data: string; purpose: string; region: string };
 const SUBPROCESSORS: Row[] = [
   { name: 'Deepgram', data: 'Interview audio', purpose: 'Speech-to-text transcription', region: 'United States' },
   { name: 'OpenAI', data: 'Transcripts, app & window metadata, screenshots', purpose: 'AI analysis of interview activity and screen context', region: 'United States' },
+  { name: 'Anthropic', data: 'Transcripts, app & window metadata, screenshots', purpose: 'AI analysis of interview activity and screen context', region: 'United States' },
   { name: 'Langfuse', data: 'AI request & response traces (transcripts, app & window metadata; emails and phone numbers masked)', purpose: 'AI quality monitoring and debugging', region: 'European Union' },
   { name: 'Cloudflare R2', data: 'Screenshots, audio, avatars', purpose: 'Encrypted object storage', region: 'Asia' },
   { name: 'Razorpay', data: 'Billing contact, payment metadata', purpose: 'Payment processing', region: 'India' },
