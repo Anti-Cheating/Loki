@@ -4,8 +4,22 @@ import { LegalPage } from '@/components/layout/LegalPage';
 export const metadata: Metadata = {
   title: 'Privacy Policy | Trueyy',
   description:
-    'How Trueyy collects, uses, and protects data. Consent-first interview monitoring — the meeting video stays in your call, captured data is encrypted with configurable retention, GDPR-aligned.',
+    'How Trueyy collects, uses and protects data. The meeting video stays in your call, captured data is encrypted with configurable retention, GDPR-aligned.',
   alternates: { canonical: 'https://www.trueyy.com/privacy' },
+  openGraph: {
+    title: 'Privacy Policy | Trueyy',
+    description: 'How Trueyy collects, uses and protects data. The meeting video stays in your call.',
+    url: 'https://www.trueyy.com/privacy',
+    siteName: 'Trueyy',
+    type: 'website',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Privacy Policy | Trueyy',
+    description: 'How Trueyy collects, uses and protects data. The meeting video stays in your call.',
+    images: ['/opengraph-image'],
+  },
   robots: { index: true, follow: true },
 };
 

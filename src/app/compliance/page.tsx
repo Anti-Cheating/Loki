@@ -4,8 +4,22 @@ import { LegalPage } from '@/components/layout/LegalPage';
 export const metadata: Metadata = {
   title: 'Compliance | Trueyy',
   description:
-    'How Trueyy supports GDPR, biometric-privacy laws, the EU AI Act, and fair-hiring obligations — consent-first, no biometric identification, encrypted with configurable retention, human-in-the-loop.',
+    'How Trueyy supports GDPR, biometric-privacy laws, the EU AI Act and fair-hiring obligations: consent-first, no biometric identification, human-in-the-loop.',
   alternates: { canonical: 'https://www.trueyy.com/compliance' },
+  openGraph: {
+    title: 'Compliance | Trueyy',
+    description: 'How Trueyy supports GDPR, biometric-privacy laws, the EU AI Act and fair-hiring obligations.',
+    url: 'https://www.trueyy.com/compliance',
+    siteName: 'Trueyy',
+    type: 'website',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Compliance | Trueyy',
+    description: 'How Trueyy supports GDPR, biometric-privacy laws, the EU AI Act and fair-hiring obligations.',
+    images: ['/opengraph-image'],
+  },
   robots: { index: true, follow: true },
 };
 

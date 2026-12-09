@@ -9,17 +9,19 @@ import { HeroVideo } from '@/components/ui/HeroVideo';
 
 export const metadata: Metadata = {
   title: 'How Trueyy Works | Real-Time Interview Integrity Monitoring',
-  description: 'Four steps to a clear, honest read on every live remote interview. Schedule, connect, monitor device-level signals, and review a plain-language timeline after every call.',
+  description: 'Four steps to a clear, honest read on every live remote interview: schedule, connect, monitor device-level signals, review a plain-language timeline.',
   alternates: { canonical: 'https://www.trueyy.com/how-it-works' },
   openGraph: {
     title: 'How Trueyy Works | Real-Time Interview Integrity Monitoring',
-    description: 'Four steps to a clear, honest read on every live remote interview. Schedule, connect, monitor device-level signals, and review a plain-language timeline after every call.',
+    description: 'Four steps to a clear, honest read on every live remote interview: schedule, connect, monitor device-level signals, review a plain-language timeline.',
     url: 'https://www.trueyy.com/how-it-works',
     siteName: 'Trueyy',
     type: 'website',
+    images: ['/opengraph-image'],
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/opengraph-image'],
     title: 'How Trueyy Works | Trueyy',
     description: 'Four steps: schedule, connect, monitor, review. Real-time integrity scoring for every live remote interview.',
   },
@@ -32,7 +34,7 @@ const howToSchema = {
   description: 'A four-step process that fits into the hiring workflow you already use.',
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Schedule', text: 'Drop a Trueyy link into the calendar invite alongside the Zoom or Meet link. Nothing else changes about how your team books the interview.' },
-    { '@type': 'HowToStep', position: 2, name: 'Connect', text: 'The candidate clicks their link, reads what is being monitored and why, and consents before anything starts. No download required.' },
+    { '@type': 'HowToStep', position: 2, name: 'Connect', text: 'The candidate clicks their link, reads what is being monitored and why, and consents before anything starts, then installs the lightweight Trueyy Helper once.' },
     { '@type': 'HowToStep', position: 3, name: 'Monitor', text: 'Trueyy reads device signals as the conversation runs and scores integrity every 30 seconds. Your interviewer sees a live feed.' },
     { '@type': 'HowToStep', position: 4, name: 'Review', text: 'The session ends with a plain-language timeline, a final integrity score, and a shareable summary that attaches to the candidate scorecard.' },
   ],
@@ -53,7 +55,7 @@ const STEPS = [
   {
     no: '02',
     heading: 'The candidate joins, with consent up front',
-    body: 'When the candidate opens the link, they see a short, plain note about what Trueyy monitors and why. There is no download and no driver to install. They read the consent screen, the session opens beside the video call, and the interview starts the same way it always has.',
+    body: 'When the candidate opens the link, they see a short, plain note about what Trueyy monitors and why. They install the lightweight Trueyy Helper once — no browser extension, no driver, no browser lockdown. They read the consent screen, the session opens beside the video call, and the interview starts the same way it always has.',
   },
   {
     no: '03',

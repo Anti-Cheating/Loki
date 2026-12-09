@@ -26,7 +26,7 @@ export default function OpengraphImage() {
             Detect AI cheating in live remote interviews
           </div>
           <div style={{ display: 'flex', color: '#E5E7EB', fontSize: 30, marginTop: 28 }}>
-            Real-time integrity scoring for Zoom, Meet & Teams. No candidate install.
+            Real-time integrity scoring for Zoom, Meet & Teams. No video stored.
           </div>
         </div>
         <div style={{ display: 'flex', color: 'rgba(255,255,255,0.5)', fontSize: 26 }}>

@@ -17,9 +17,11 @@ export const metadata: Metadata = {
     url: 'https://www.trueyy.com/resources',
     siteName: 'Trueyy',
     type: 'website',
+    images: ['/opengraph-image'],
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/opengraph-image'],
     title: 'Resources | Trueyy',
     description: 'Guides on detecting AI cheating, GDPR compliance, and running a fair remote interview process.',
   },

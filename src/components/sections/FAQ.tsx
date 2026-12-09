@@ -12,7 +12,7 @@ const ITEMS = [
   },
   {
     q: 'Does the candidate need to install anything?',
-    a: 'No. Candidates join through a standard browser tab with a consent screen before anything starts. Nothing is downloaded or installed. The monitoring runs through the browser session Trueyy opens alongside the video call.',
+    a: 'Yes — a lightweight desktop helper, installed once in under a minute. There is no browser extension and no browser lockdown. The candidate sees a consent screen first, grants screen, mic and camera permissions explicitly, and can revoke them at any time.',
   },
   {
     q: 'Which video platforms does it work with?',

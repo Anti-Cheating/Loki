@@ -5,7 +5,7 @@ const buildContent = (resourceLines: string) => `# Trueyy
 
 > Real-time interview integrity monitoring for remote hiring. Trueyy catches AI tool use, app switching, paste velocity, and scripted answers during live remote interviews — giving interviewers a clear, honest read before they extend an offer.
 
-Trueyy is an early-access SaaS platform built for staffing agencies and enterprise hiring teams. It sits beside the video call your team already uses (Zoom, Google Meet, Microsoft Teams) and reads device-level signals from the candidate's machine in real time. The meeting video stays inside your call — Trueyy never taps it. No browser lockdown. No candidate install.
+Trueyy is an early-access SaaS platform built for staffing agencies and enterprise hiring teams. It sits beside the video call your team already uses (Zoom, Google Meet, Microsoft Teams) and reads device-level signals from the candidate's machine in real time. The meeting video stays inside your call — Trueyy never taps it. No browser lockdown. No browser extension — a lightweight desktop helper, installed once.
 
 ## Product
 

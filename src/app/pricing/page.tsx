@@ -18,9 +18,11 @@ export const metadata: Metadata = {
     url: 'https://www.trueyy.com/pricing',
     siteName: 'Trueyy',
     type: 'website',
+    images: ['/opengraph-image'],
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/opengraph-image'],
     title: 'Pricing | Trueyy',
     description: 'Start free with 3 interviews. Starter at ₹10,000/mo. Growth at ₹1,50,000/mo. Save 20% on annual billing.',
   },
