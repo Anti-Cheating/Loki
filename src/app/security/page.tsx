@@ -8,17 +8,19 @@ import { BookDemoButton } from '@/components/ui/BookDemoButton';
 
 export const metadata: Metadata = {
   title: 'Security & Privacy | Trueyy Interview Integrity',
-  description: 'Trueyy is built consent-first: candidates always know what is monitored, data is encrypted in transit and at rest, retention is configurable, and deletion is one click. GDPR aligned, SOC 2 in progress.',
+  description: 'Consent-first interview monitoring: candidates always know what is watched. Encrypted at rest and in transit, configurable retention, GDPR aligned.',
   alternates: { canonical: 'https://www.trueyy.com/security' },
   openGraph: {
     title: 'Security & Privacy | Trueyy Interview Integrity',
-    description: 'Trueyy is built consent-first: candidates always know what is monitored, data is encrypted in transit and at rest, retention is configurable, and deletion is one click. GDPR aligned, SOC 2 in progress.',
+    description: 'Consent-first interview monitoring: candidates always know what is watched. Encrypted at rest and in transit, configurable retention, GDPR aligned.',
     url: 'https://www.trueyy.com/security',
     siteName: 'Trueyy',
     type: 'website',
+    images: ['/opengraph-image'],
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/opengraph-image'],
     title: 'Security & Privacy | Trueyy',
     description: 'Consent-first interview monitoring. Encrypted in transit and at rest, configurable retention, GDPR aligned, SOC 2 in progress.',
   },

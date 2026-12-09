@@ -5,7 +5,7 @@ const siteUrl = 'https://www.trueyy.com';
 
 export const metadata: Metadata = {
   title: 'Trueyy | Detect AI Cheating in Live Remote Interviews',
-  description: 'Trueyy detects Cluely, InterviewCoder, ChatGPT, and other AI tools during live remote interviews. Real-time integrity scoring for Zoom, Google Meet, and Microsoft Teams.',
+  description: 'Trueyy detects Cluely, InterviewCoder, ChatGPT and 50+ AI tools during live remote interviews. Real-time integrity scoring for Zoom, Meet and Teams.',
   alternates: { canonical: siteUrl },
   openGraph: {
     title: 'Trueyy | Detect AI Cheating in Live Remote Interviews',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Trueyy | AI Cheating Detection for Live Interviews',
-    description: 'Detects Cluely, InterviewCoder, and 50+ AI tools during live Zoom, Meet, and Teams interviews. No candidate install.',
+    description: 'Detects Cluely, InterviewCoder, and 50+ AI tools during live Zoom, Meet, and Teams interviews. No video recorded or stored.',
     creator: '@trueyy',
   },
 };
@@ -40,7 +40,7 @@ const faqSchema = {
     {
       '@type': 'Question',
       name: 'Does the candidate need to install anything?',
-      acceptedAnswer: { '@type': 'Answer', text: 'No. Candidates join through a standard browser tab with a consent screen before anything starts. Nothing is downloaded or installed.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes — a lightweight desktop helper, installed once in under a minute. There is no browser extension and no browser lockdown. The candidate sees a consent screen first, grants screen, mic and camera permissions explicitly, and can revoke them at any time.' },
     },
     {
       '@type': 'Question',

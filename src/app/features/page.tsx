@@ -8,17 +8,19 @@ import { BookDemoButton } from '@/components/ui/BookDemoButton';
 
 export const metadata: Metadata = {
   title: 'Detection Features | How Trueyy Catches AI Cheating in Interviews',
-  description: 'Signal layers running in real time: AI tool fingerprinting, app focus tracking, paste velocity, off-screen device signals, and answer structure analysis — with reading-gaze analysis on the roadmap.',
+  description: 'Six signal layers running in real time: AI tool fingerprinting, app focus tracking, paste velocity, off-screen device signals and answer structure analysis.',
   alternates: { canonical: 'https://www.trueyy.com/features' },
   openGraph: {
     title: 'Detection Features | How Trueyy Catches AI Cheating in Interviews',
-    description: 'Signal layers running in real time: AI tool fingerprinting, app focus tracking, paste velocity, off-screen device signals, and answer structure analysis — with reading-gaze analysis on the roadmap.',
+    description: 'Six signal layers running in real time: AI tool fingerprinting, app focus tracking, paste velocity, off-screen device signals and answer structure analysis.',
     url: 'https://www.trueyy.com/features',
     siteName: 'Trueyy',
     type: 'website',
+    images: ['/opengraph-image'],
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/opengraph-image'],
     title: 'Detection Features | Trueyy',
     description: 'Six real-time signal layers that catch AI tool use, paste velocity, app switching, and scripted answers during live interviews.',
   },

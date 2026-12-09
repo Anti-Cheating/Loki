@@ -6,6 +6,20 @@ export const metadata: Metadata = {
   description:
     'The terms that govern your use of Trueyy — accounts, acceptable use, intellectual property, disclaimers, and liability.',
   alternates: { canonical: 'https://www.trueyy.com/terms' },
+  openGraph: {
+    title: 'Terms of Service | Trueyy',
+    description: 'The terms that govern your use of Trueyy.',
+    url: 'https://www.trueyy.com/terms',
+    siteName: 'Trueyy',
+    type: 'website',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Terms of Service | Trueyy',
+    description: 'The terms that govern your use of Trueyy.',
+    images: ['/opengraph-image'],
+  },
   robots: { index: true, follow: true },
 };
 

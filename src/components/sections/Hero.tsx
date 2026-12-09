@@ -25,7 +25,7 @@ export function Hero() {
           </div>
           <div className="hero-meta reveal" data-d="4">
             <span><i className="live-dot" /> Works inside Zoom, Meet &amp; Teams</span>
-            <span>No candidate install required</span>
+            <span>Lightweight helper, one-time setup</span>
             <span>Consent-first by design</span>
           </div>
           <div className="trust-badges reveal" data-d="4">

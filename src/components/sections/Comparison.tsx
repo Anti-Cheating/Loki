@@ -27,7 +27,7 @@ export function Comparison() {
               ['Works inside Zoom, Meet, and Teams', 'No', 'Yes'],
               ['Specifically detects Cluely and InterviewCoder', 'No', 'Yes'],
               ['Weighs signals together instead of single triggers', 'Rule-based', 'Yes'],
-              ['No heavy browser install for candidates', 'Heavy', 'Yes'],
+              ['No browser lockdown or extension for candidates', 'Heavy', 'Yes'],
               ['Timestamped session log after the call', 'No', 'Yes'],
               ['No video stored on third-party servers', 'No', 'Yes'],
               ['Consent-first with full candidate disclosure', 'No', 'Yes'],

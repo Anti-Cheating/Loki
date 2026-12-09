@@ -18,6 +18,13 @@ export const metadata: Metadata = {
     url: 'https://www.trueyy.com/sub-processors',
     siteName: 'Trueyy',
     type: 'website',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Sub-processors | Trueyy',
+    description: 'The third-party services Trueyy uses, the data each handles, and where it is processed.',
+    images: ['/opengraph-image'],
   },
 };
 

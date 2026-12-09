@@ -30,7 +30,7 @@ export function HowItWorks() {
               </svg>
             </div>
             <h3>Connect</h3>
-            <p>The candidate clicks their link, reads what is being monitored and why, and consents before anything starts. The session opens beside the video call. No download required.</p>
+            <p>The candidate clicks their link, reads what is being monitored and why, and consents before anything starts, then installs the lightweight Trueyy Helper once. The session opens beside the video call.</p>
           </div>
           <div className="step card reveal" data-d="3">
             <span className="step-no">03</span>

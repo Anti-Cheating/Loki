@@ -16,9 +16,11 @@ export const metadata: Metadata = {
     url: 'https://www.trueyy.com/comparison',
     siteName: 'Trueyy',
     type: 'website',
+    images: ['/opengraph-image'],
   },
   twitter: {
     card: 'summary_large_image',
+    images: ['/opengraph-image'],
     title: 'Trueyy vs Traditional Proctoring',
     description: 'Exam proctoring locks down a test. Trueyy reads a live interview. See why they solve completely different problems.',
   },

@@ -13,7 +13,7 @@ The candidate is talking to you. Their AI is answering.
 
 Cluely, InterviewCoder, ChatGPT. The tools that ghost-write interviews have gotten disturbingly good. Trueyy reads every signal they leave behind and gives your team a real read before you extend the offer.
 
-Works inside Zoom, Meet and Teams. No candidate install required. Consent-first by design.
+Works inside Zoom, Meet and Teams. No browser extension or lockdown. Consent-first by design.
 
 ---
 
@@ -36,7 +36,7 @@ Four steps. Your interviewers do one of them.
 Trueyy fits into the hiring process you already run. Set it up once, then let it run silently in the background of every call while your team focuses on the conversation.
 
 1. Schedule — Drop a Trueyy link into the calendar invite alongside the Zoom or Meet link. Nothing else changes about how your team books the interview.
-2. Connect — The candidate clicks their link, reads what is being monitored and why, and consents before anything starts. The session opens beside the video call. No download required.
+2. Connect — The candidate clicks their link, reads what is being monitored and why, and consents before anything starts, then installs the lightweight Trueyy Helper once. The session opens beside the video call.
 3. Monitor — Trueyy reads device signals as the conversation runs and scores integrity every 30 seconds. Your interviewer sees a live feed without having to ask the candidate anything different.
 4. Review — The session ends with a plain-language timeline, a final integrity score, and a shareable summary that attaches directly to the candidate scorecard in your ATS.
 
@@ -93,7 +93,7 @@ Capability comparison:
 - Works inside Zoom, Meet, and Teams: Traditional proctoring No, Trueyy Yes
 - Specifically detects Cluely and InterviewCoder: Traditional proctoring No, Trueyy Yes
 - Weighs signals together instead of single triggers: Traditional proctoring Rule-based, Trueyy Yes
-- No heavy browser install for candidates: Traditional proctoring Heavy, Trueyy Yes
+- No browser lockdown or extension for candidates: Traditional proctoring Heavy, Trueyy Yes
 - Timestamped session log after the call: Traditional proctoring No, Trueyy Yes
 - No video stored on third-party servers: Traditional proctoring No, Trueyy Yes
 - Consent-first with full candidate disclosure: Traditional proctoring No, Trueyy Yes
@@ -135,7 +135,7 @@ Trueyy reads device-level signals from the candidate's browser session: which ap
 Trueyy has recognition patterns for ChatGPT, Claude, Gemini, GitHub Copilot, Cluely, and InterviewCoder. Detection is based on structural output signatures, not keyword lists, so prompt rewrites do not defeat it. We update detection patterns regularly as new tools enter the market.
 
 ### Does the candidate need to install anything?
-No. Candidates join through a standard browser tab with a consent screen before anything starts. Nothing is downloaded or installed. The monitoring runs through the browser session Trueyy opens alongside the video call.
+Yes — a lightweight desktop helper, installed once in under a minute. There is no browser extension and no browser lockdown. The candidate sees a consent screen first, grants screen, mic and camera permissions explicitly, and can revoke them at any time.
 
 ### Which video platforms does it work with?
 Trueyy sits beside the calls you already run on Zoom, Google Meet, and Microsoft Teams. The interview happens where it always has. Trueyy is the second tab your team opens on their side.
